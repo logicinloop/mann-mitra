@@ -1,0 +1,93 @@
+/* Full page background */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: "Arial", sans-serif;
+  background-color: #e0f0ff; /* Faint blue for the whole page */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Make the container fill most of the page */
+.games-container {
+  width: 100%;
+  height: 100%;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Page header */
+.games-container h2 {
+  color: #004080; /* Dark blue header */
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+/* Games row */
+.games-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  flex-grow: 1; /* Take remaining space */
+  align-items: center;
+}
+
+/* Individual game card */
+.game-card {
+  flex: 0 0 180px;
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.game-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px #00bfff;
+}
+
+.game-image {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.game-card h3 {
+  color: #00bfff;
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #00bfff;
+}
+
+.game-card p {
+  color: #cce6ff;
+  font-size: 1rem;
+}
+
+/* Back button */
+.back-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.back-btn:hover {
+  background-color: #357abd;
+}

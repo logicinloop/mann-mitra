@@ -1,0 +1,55 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: #e0f7ff; /* light blue theme */
+  padding: 50px 20px;
+}
+
+.landing-title {
+  font-size: 2.5rem;
+  color: #004a99;
+  margin-bottom: 40px;
+}
+
+.landing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 30px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.landing-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.landing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.landing-card h2 {
+  margin-top: 10px;
+  color: #004a99;
+}
+
+.landing-card p {
+  margin-top: 5px;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.empty-card {
+  background: transparent;
+  box-shadow: none;
+  cursor: default;
+}

@@ -1,0 +1,77 @@
+.helplines-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #e0f7ff; /* soft light blue */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.helplines-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.helplines-header h1 {
+  font-size: 2rem;
+  color: #004a99;
+}
+
+.back-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #357abd;
+}
+
+.helplines-intro {
+  font-size: 1.1rem;
+  color: #004a99;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.helplines-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.helpline-card {
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.helpline-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.helpline-card h3 {
+  color: #004a99;
+  margin-bottom: 5px;
+}
+
+.helpline-card .number {
+  font-weight: bold;
+  color: #1a73e8;
+  margin-bottom: 5px;
+}
+
+.helpline-card .desc {
+  color: #333;
+  font-size: 0.95rem;
+}

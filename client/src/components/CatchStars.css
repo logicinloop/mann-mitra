@@ -1,0 +1,66 @@
+.catch-game-container {
+  width: 400px;
+  margin: 20px auto;
+  background: radial-gradient(circle, #0f0c29, #302b63, #24243e);
+  border-radius: 20px;
+  padding: 20px;
+  position: relative;
+  color: #fff;
+  box-shadow: 0 0 20px #6c63ff, 0 0 40px #ff6ec7;
+}
+
+.catch-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 5px #6c63ff, 0 0 10px #ff6ec7, 0 0 20px #fff;
+  margin-bottom: 15px;
+}
+
+.score-box {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fffc00;
+  text-align: center;
+  text-shadow: 0 0 5px #fff, 0 0 10px #fffc00, 0 0 20px #fffc00;
+  margin-bottom: 15px;
+}
+
+.catch-area {
+  width: 100%;
+  height: 300px;
+  background: #111;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 0 20px #6c63ff;
+}
+
+.falling-star {
+  position: absolute;
+  font-size: 2rem;
+  cursor: pointer;
+  animation: glow 1.5s infinite alternate;
+  text-shadow:
+    0 0 5px #fffc00,
+    0 0 10px #fffc00,
+    0 0 20px #fffc00,
+    0 0 40px #fffc00;
+  transition: transform 0.2s;
+}
+
+.falling-star:hover {
+  transform: scale(1.5) rotate(20deg);
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 5px #fffc00, 0 0 10px #fffc00, 0 0 20px #fffc00, 0 0 40px #fffc00;
+  }
+  50% {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fffc00, 0 0 40px #fffc00, 0 0 60px #fffc00;
+  }
+  100% {
+    text-shadow: 0 0 5px #fffc00, 0 0 10px #fffc00, 0 0 20px #fffc00, 0 0 40px #fffc00;
+  }
+}

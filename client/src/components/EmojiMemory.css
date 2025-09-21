@@ -1,0 +1,67 @@
+.emoji-container {
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #FFF1F5, #C1E1C1);
+  border-radius: 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.emoji-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.emoji-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.emoji-card {
+  width: 80px;
+  height: 80px;
+  background: #FFF;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.emoji-card.flipped {
+  background: linear-gradient(45deg, #FFD1DC, #B4F8C8);
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #FFD700, 0 0 25px #FFB6C1;
+}
+
+.win-message-emoji {
+  color: #2E8B57;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.restart-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg, #FFB6C1, #FFD700);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 0 10px #FFB6C1, 0 0 20px #FFD700;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.restart-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #FFFC00, 0 0 30px #FFB6C1;
+}
